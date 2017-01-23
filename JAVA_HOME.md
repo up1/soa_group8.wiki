@@ -2,7 +2,7 @@
 
 **1. ค้นหาที่อยู่ของ Java -> jdk**
 
-![1](https://lh4.googleusercontent.com/aDjgHyi8xSAA78hd0jnoClfoL4jCMN8wVHGOP1tuowyav8H0spQffjWg_KfCzYIxM2ttqxQBwXwy_Ac=w1366-h638)
+![1](https://raw.githubusercontent.com/up1/soa_group8/master/1.png)
 
 **2. เปิด Command Prompt พิมพ์คำสั่ง**
 * `set JAVA_HOME=C:\Program Files\Java\jdk1.8.0_71`
