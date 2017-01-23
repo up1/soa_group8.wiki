@@ -13,3 +13,5 @@
 * `set PATH=.;%MAVEN_HOME%\bin;%PATH%`
 
 โดยสามารถตรวจสอบได้ว่าการติดตั้งสำเร็จหรือไม่โดยพิมพ์คำสั่ง `mvn -version` ถ้าสำเร็จจะแสดง version ของ Apache Maven
+
+![5](https://lh5.googleusercontent.com/wMIvy7hELa5Sd3wHnrXNRD1yQR1RYdKi3qHtCW8I0YLpHDTSIyOiowi_FF2zRrWSmgyIA7CUDcfiliQ=w1366-h662)
