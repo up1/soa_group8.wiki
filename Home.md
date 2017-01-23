@@ -3,3 +3,4 @@
 ### Assignment 1:
 
 1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
+2. [Installing Apache Maven](MAVEN_HOME)
