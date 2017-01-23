@@ -2,4 +2,4 @@
 
 ### Assignment 1:
 
-* [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
+1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
