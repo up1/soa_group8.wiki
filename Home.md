@@ -1,3 +1,5 @@
 # Welcome to the soa_group8 wiki!
 
-[หน้าทดสอบ](Test)
+### Assignment 1:
+
+[Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
