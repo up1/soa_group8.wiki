@@ -11,4 +11,4 @@
 โดยสามารถตรวจสอบได้ว่าการติดตั้งสำเร็จหรือไม่โดยพิมพ์คำสั่ง `javac -version` ถ้าสำเร็จจะแสดง version ของ java compiler
 
 
-![2](https://lh4.googleusercontent.com/bkwPdg7DC5n0Mstzjn8vMZEOfZDUK94OSRXNfIQBDKEYV8AnS_idXOwU37Gep1dsC8b9QjC_-YvK8vg=w1366-h638)
+![2](https://raw.githubusercontent.com/up1/soa_group8/master/2.png)
