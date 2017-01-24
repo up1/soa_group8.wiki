@@ -1,5 +1,6 @@
 # Welcome to the soa_group8 wiki!
-
+## Project
+[Project Overview](Project)
 ### Assignment 1:
 
 1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
