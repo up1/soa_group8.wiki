@@ -1,5 +1,5 @@
 #ระบบจองโรงแรม
-![Main UI](https://raw.githubusercontent.com/up1/soa_group8/master/Wiki/Main-UI.png)
+![Main UI](https://raw.githubusercontent.com/up1/soa_group8/master/System/Main-UI.png)
 ##Features and Services
 * Key Features
   * จองห้องพักผ่านหน้าเว็บไซด์
