@@ -2,11 +2,11 @@
 
 **1. เปิด https://maven.apache.org/download.cgi เพื่อดาวน์โหลด `Binary zip archive: apache-maven-3.3.9-bin.zip`**
 
-![3](https://raw.githubusercontent.com/up1/soa_group8/master/3.png)
+![3](https://raw.githubusercontent.com/up1/soa_group8/master/Assignment_1/Images/3.png)
 
 **2. แตกไฟล์ `apache-maven-3.3.9-bin.zip`**
 
-![4](https://raw.githubusercontent.com/up1/soa_group8/master/4.png)
+![4](https://raw.githubusercontent.com/up1/soa_group8/master/Assignment_1/Images/4.png)
 
 **3. เปิด Command Prompt และพิมพ์คำสั่งที่โยงไปยังที่เก็บไฟล์ที่ดาวน์โหลด**
 * `set MAVEN_HOME=D:\Download Programs\Apache Maven\apache-maven-3.3.9`
@@ -14,4 +14,4 @@
 
 โดยสามารถตรวจสอบได้ว่าการติดตั้งสำเร็จหรือไม่โดยพิมพ์คำสั่ง `mvn -version` ถ้าสำเร็จจะแสดง version ของ Apache Maven
 
-![5](https://raw.githubusercontent.com/up1/soa_group8/master/5.png)
+![5](https://raw.githubusercontent.com/up1/soa_group8/master/Assignment_1/Images/5.png)
