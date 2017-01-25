@@ -6,4 +6,4 @@
 * Project
   * [Overview](Project)
 * Assignment
-  * Assignment 2
+  * [Assignment 2](Assignment 2)
