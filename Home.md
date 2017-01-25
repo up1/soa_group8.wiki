@@ -6,3 +6,7 @@
 1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
 2. [Installing Apache Maven](MAVEN_HOME)
 3. [Using Maven to build project](Spring Boot)
+
+### Assignment 2:
+
+  * [Assignment 2](Assignment 2)
