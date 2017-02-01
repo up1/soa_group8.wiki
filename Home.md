@@ -10,3 +10,7 @@
 ### Assignment 2:
 
   * [Assignment 2](Assignment 2)
+
+### Assignment 3:
+
+  * [Silk Installation](Silk-Installation)
