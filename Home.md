@@ -5,11 +5,11 @@
 
 1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
 2. [Installing Apache Maven](MAVEN_HOME)
-3. [Using Maven to build project](Spring Boot)
+3. [Using Maven to build project](https://github.com/up1/soa_group8/wiki/Spring-Boot/)
 
 ### Assignment 2:
 
-  * [Assignment 2](Assignment 2)
+  * [Assignment 2](https://github.com/up1/soa_group8/wiki/Assignment-2)
 
 ### Assignment 3:
 
