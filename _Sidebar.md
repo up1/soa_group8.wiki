@@ -5,6 +5,7 @@
   * [Spring Boot](https://github.com/up1/soa_group8/wiki/Spring-Boot/)
 * Project
   * [Overview](Project)
+  * [Flow Diagram](https://github.com/up1/soa_group8/wiki/Work-Flow-Diagram)
 * Assignment
   * [Assignment 2](https://github.com/up1/soa_group8/wiki/Assignment-2)
   * [Assignment 3](Silk-Installation)
