@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/up1/soa_group8/master/KMITL_Residence/document/service_blueprint/Renovation%20room.png)
