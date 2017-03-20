@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/up1/soa_group8/master/KMITL_Residence/document/service_blueprint/Check%20in%20and%20Check%20out.png)
