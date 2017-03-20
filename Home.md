@@ -1,6 +1,13 @@
 # Welcome to the soa_group8 wiki!
 ## Project
 [Project Overview](Project)
+
+## Present 22/03/2560
+
+- [Work Flow Diagram](https://github.com/up1/soa_group8/wiki/Work-Flow-Diagram)
+
+- [Database Schema](https://github.com/up1/soa_group8/wiki/Database-Schema)
+
 ### Assignment 1:
 
 1. [Setting the JAVA_HOME Variable in Windows](JAVA_HOME)
@@ -14,9 +21,3 @@
 ### Assignment 3:
 
   * [Silk Installation](Silk-Installation)
-
-## Present 22/03/2560
-
-- [Work Flow Diagram](https://github.com/up1/soa_group8/wiki/Work-Flow-Diagram)
-
-- [Database Schema](https://github.com/up1/soa_group8/wiki/Database-Schema)
