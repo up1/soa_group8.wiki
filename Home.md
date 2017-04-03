@@ -2,6 +2,12 @@
 ## Project
 - [Project Overview](Project)
 
+## Present 04/04/2560
+- Features
+- UI
+- Service and API => endpoint name, request format, response format
+- Database
+
 ## Present 22/03/2560
 
 - [Work Flow Diagram](https://github.com/up1/soa_group8/wiki/Work-Flow-Diagram)
