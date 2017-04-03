@@ -7,7 +7,7 @@
 - UI
 - Service and API => endpoint name, request format, response format
 - Database
-- [Presentation](https://github.com/up1/soa_group8/blob/master/KMITL_Residence/document/KMITL_Residence.pptx)
+- [Presentation](https://github.com/up1/soa_group8/blob/master/KMITL_Residence/document/KMITL_Residence.pdf)
 
 ## Present 22/03/2560
 
