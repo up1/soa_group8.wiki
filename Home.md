@@ -6,7 +6,11 @@
 - Features
 - UI
 - Service and API => endpoint name, request format, response format
-- Database
+  * [Reservation Service](https://github.com/up1/soa_group8/tree/master/KMITL_Residence/reservation-service)
+  * [Rooms Service](https://github.com/up1/soa_group8/tree/master/KMITL_Residence/rooms-service)
+  * [Email Service](https://github.com/up1/soa_group8/tree/master/KMITL_Residence/email-service)
+  * [User Service](https://github.com/up1/soa_group8/tree/master/KMITL_Residence/user-service)
+- [Database](https://github.com/up1/soa_group8/wiki/Database-Schema)
 - [Presentation](https://github.com/up1/soa_group8/blob/master/KMITL_Residence/document/KMITL_Residence.pdf)
 
 ## Present 22/03/2560
