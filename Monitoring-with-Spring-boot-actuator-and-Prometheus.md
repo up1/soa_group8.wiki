@@ -1,4 +1,3 @@
-# Monitoring with Spring Boot Actuator and Prometheus
 ## Spring Boot Actuator
 1. เพิ่ม dependency ใน pom.xml สำหรับแต่ละ Service
    ```
